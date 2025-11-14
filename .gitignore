@@ -1,0 +1,46 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+.env/
+
+# Paquetes y dependencias
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Archivos temporales
+*.log
+*.tmp
+*.temp
+
+# Configuración de IDEs / Editores
+# VSCode
+.vscode/
+# PyCharm
+.idea/
+
+# Archivos de pruebas
+.coverage
+.pytest_cache/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Configuración de sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno
+*.env
+.env.*
+
+# Cachés adicionales
+__pypackages__/
+.cache/

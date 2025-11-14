@@ -1,0 +1,155 @@
+2025-11-11 23:29:05,840 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:29:06,396 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:29:06,942 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:29:07,490 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:29:08,035 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:29:08,579 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:35:14,329 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:35:14,861 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:35:15,459 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:35:15,993 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:35:16,523 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:35:17,057 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:35:17,057 - modules.transform - INFO - Iniciando proceso de transformación y cálculo de KPIs...
+2025-11-11 23:35:17,058 - modules.transform - INFO - Tablas recibidas: ['User', 'driver', 'travel', 'payment', 'driver_availability', 'zone']
+2025-11-11 23:35:17,069 - modules.transform - INFO - Limpieza y normalización de datos completada.
+2025-11-11 23:35:17,069 - modules.transform - INFO - Calculando KPIs de tiempo (espera y duración)...
+2025-11-11 23:35:17,073 - modules.transform - INFO - Tiempo promedio de espera: 5.0 minutos
+2025-11-11 23:35:17,073 - modules.transform - INFO - Duración promedio de viaje: 17.15 minutos
+2025-11-11 23:35:17,073 - modules.transform - INFO - Calculando tasa de aceptación de viajes por conductor...
+2025-11-11 23:35:17,077 - modules.transform - INFO - Tasa promedio de aceptación: 87.56%
+2025-11-11 23:35:17,077 - modules.transform - INFO - Calculando porcentaje de viajes sin incidencias...
+2025-11-11 23:35:17,078 - modules.transform - INFO - % de viajes sin incidencias: 80.0%
+2025-11-11 23:35:17,078 - modules.transform - INFO - Calculando satisfacción promedio del cliente...
+2025-11-11 23:35:17,079 - modules.transform - INFO - Rating promedio usuarios: 4.15
+2025-11-11 23:35:17,079 - modules.transform - INFO - Calculando tasa de retención de clientes...
+2025-11-11 23:35:17,085 - modules.transform - INFO - Promedio tasa de retención: 16.23%
+2025-11-11 23:35:17,085 - modules.transform - INFO - Calculando KPIs de ingresos (totales y promedio por conductor)...
+2025-11-11 23:35:17,087 - modules.transform - INFO - Ingresos mensuales calculados: 1 registros
+2025-11-11 23:35:17,087 - modules.transform - INFO - Ingreso promedio global por conductor: 15775.00
+2025-11-11 23:35:17,088 - modules.transform - INFO - Limpiando valores infinitos y nulos finales...
+2025-11-11 23:35:17,089 - modules.transform - INFO - Transformación completada. Total de KPIs generados: 8
+2025-11-11 23:35:17,089 - modules.load - INFO - Iniciando guardado múltiple de 8 resultados en C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output
+2025-11-11 23:35:17,092 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_tiempo_espera_20251111_233517.csv (1 filas, columnas: ['kpi', 'valor'])
+2025-11-11 23:35:17,093 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_duracion_promedio_20251111_233517.csv (1 filas, columnas: ['kpi', 'valor'])
+2025-11-11 23:35:17,094 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_tasa_aceptacion_20251111_233517.csv (20 filas, columnas: ['driver_id', 'tasa_aceptacion'])
+2025-11-11 23:35:17,094 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_viajes_sin_incidencias_20251111_233517.csv (1 filas, columnas: ['kpi', 'valor'])
+2025-11-11 23:35:17,095 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_satisfaccion_cliente_20251111_233517.csv (1 filas, columnas: ['kpi', 'valor'])
+2025-11-11 23:35:17,096 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_tasa_retencion_20251111_233517.csv (20 filas, columnas: ['user_id', 'tasa_retencion'])
+2025-11-11 23:35:17,097 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_ingresos_mensuales_20251111_233517.csv (1 filas, columnas: ['anio', 'mes', 'ingreso_total'])
+2025-11-11 23:35:17,098 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\kpi_ingreso_promedio_conductor_20251111_233517.csv (20 filas, columnas: ['driver_id', 'ingreso_promedio_conductor'])
+2025-11-11 23:35:17,098 - modules.load - INFO - Total de archivos guardados: 8
+2025-11-11 23:35:17,098 - modules.load - INFO - Proceso de guardado múltiple completado correctamente.
+2025-11-11 23:46:24,881 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:46:25,579 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:46:26,134 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:46:26,666 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:46:27,195 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:46:27,724 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:46:27,724 - modules.transform - INFO - Iniciando proceso de transformación de datos operacionales...
+2025-11-11 23:46:27,724 - modules.transform - INFO - Limpiando tabla 'User'...
+2025-11-11 23:48:46,586 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:48:47,130 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:48:47,675 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:48:48,221 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:48:48,766 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:48:49,310 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:48:49,310 - modules.transform - INFO - 🔄 Iniciando proceso de transformación de datos operacionales...
+2025-11-11 23:48:49,310 - modules.transform - INFO - 👤 Limpiando tabla 'User'...
+2025-11-11 23:48:49,310 - modules.transform - INFO - Columnas detectadas en 'User': ['user_id', 'name', 'lastname', 'email', 'gender', 'age', 'city', 'registration_date', 'num_viajes_usuario']
+2025-11-11 23:48:49,321 - modules.transform - INFO - ✅ 'User' lista (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:48:49,321 - modules.transform - INFO - 🚗 Limpiando tabla 'driver'...
+2025-11-11 23:48:49,321 - modules.transform - INFO - Columnas detectadas en 'driver': ['driver_id', 'name', 'lastname', 'email', 'registration_date', 'license', 'vehicle', 'state', 'city', 'join_date', 'viajes_asignados', 'viajes_aceptados', 'calificacion_promedio', 'activo']
+2025-11-11 23:48:49,330 - modules.transform - INFO - ✅ 'driver' lista (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:48:49,330 - modules.transform - INFO - 🕒 Limpiando tabla 'driver_availability'...
+2025-11-11 23:48:49,330 - modules.transform - INFO - Columnas detectadas: ['availability_id', 'conductor_id', 'date', 'availability_status', 'hora_inicio_turno', 'hora_fin_turno', 'ciudad']
+2025-11-11 23:48:49,334 - modules.transform - INFO - ✅ 'driver_availability' lista (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:48:49,334 - modules.transform - INFO - 🚕 Limpiando tabla 'travel'...
+2025-11-11 23:48:49,334 - modules.transform - INFO - Columnas detectadas: ['travel_id', 'user_id', 'driver_id', 'origin_id', 'destination_id', 'request_date', 'start_date', 'finish_date', 'travel_state', 'price', 'user_rating', 'driver_rating', 'distancia_km', 'tiempo_espera_min', 'duracion_min', 'flag_sin_incidencia']
+2025-11-11 23:48:49,336 - modules.transform - INFO - ✅ 'travel' lista (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:48:49,336 - modules.transform - INFO - 💰 Limpiando tabla 'payment'...
+2025-11-11 23:48:49,336 - modules.transform - INFO - Columnas detectadas: ['payment_id', 'travel_id', 'driver_id', 'metodo_pago', 'monto', 'fecha_pago', 'estado_pago', 'mes', 'anio']
+2025-11-11 23:48:49,339 - modules.transform - INFO - ✅ 'payment' lista (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:48:49,339 - modules.transform - INFO - 🗺 Limpiando tabla 'zone'...
+2025-11-11 23:48:49,339 - modules.transform - INFO - Columnas detectadas: ['zone_id', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio']
+2025-11-11 23:48:49,340 - modules.transform - INFO - ✅ 'zone' lista (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:48:49,342 - modules.transform - INFO - 🎯 Transformación completada: 6 tablas limpias generadas.
+2025-11-11 23:48:49,342 - modules.load - INFO - Iniciando guardado múltiple de 6 resultados en C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output
+2025-11-11 23:48:49,345 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\user_limpio_20251111_234849.csv (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:48:49,347 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_limpio_20251111_234849.csv (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:48:49,348 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_availability_limpio_20251111_234849.csv (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:48:49,349 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\travel_limpio_20251111_234849.csv (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:48:49,350 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\payment_limpio_20251111_234849.csv (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:48:49,351 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\zone_limpio_20251111_234849.csv (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:48:49,351 - modules.load - INFO - Total de archivos guardados: 6
+2025-11-11 23:48:49,351 - modules.load - INFO - Proceso de guardado múltiple completado correctamente.
+2025-11-11 23:53:07,404 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:53:07,944 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:53:08,495 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:53:09,039 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:53:09,580 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:53:10,130 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:53:10,130 - modules.transform - INFO - Iniciando proceso de transformación de datos operacionales...
+2025-11-11 23:53:10,130 - modules.transform - INFO - 👤 Limpiando tabla 'User'...
+2025-11-11 23:53:10,131 - modules.transform - INFO - Columnas detectadas en 'User': ['user_id', 'name', 'lastname', 'email', 'gender', 'age', 'city', 'registration_date', 'num_viajes_usuario']
+2025-11-11 23:53:10,141 - modules.transform - INFO - 'User' lista (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:53:10,141 - modules.transform - INFO - Limpiando tabla 'driver'...
+2025-11-11 23:53:10,141 - modules.transform - INFO - Columnas detectadas en 'driver': ['driver_id', 'name', 'lastname', 'email', 'registration_date', 'license', 'vehicle', 'state', 'city', 'join_date', 'viajes_asignados', 'viajes_aceptados', 'calificacion_promedio', 'activo']
+2025-11-11 23:53:10,149 - modules.transform - INFO - 'driver' lista (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:53:10,149 - modules.transform - INFO - Limpiando tabla 'driver_availability'...
+2025-11-11 23:53:10,149 - modules.transform - INFO - Columnas detectadas: ['availability_id', 'conductor_id', 'date', 'availability_status', 'hora_inicio_turno', 'hora_fin_turno', 'ciudad']
+2025-11-11 23:53:10,153 - modules.transform - INFO - 'driver_availability' lista (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:53:10,154 - modules.transform - INFO - Limpiando tabla 'travel'...
+2025-11-11 23:53:10,154 - modules.transform - INFO - Columnas detectadas: ['travel_id', 'user_id', 'driver_id', 'origin_id', 'destination_id', 'request_date', 'start_date', 'finish_date', 'travel_state', 'price', 'user_rating', 'driver_rating', 'distancia_km', 'tiempo_espera_min', 'duracion_min', 'flag_sin_incidencia']
+2025-11-11 23:53:10,158 - modules.transform - INFO - 'travel' lista (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:53:10,158 - modules.transform - INFO - Limpiando tabla 'payment'...
+2025-11-11 23:53:10,158 - modules.transform - INFO - Columnas detectadas: ['payment_id', 'travel_id', 'driver_id', 'metodo_pago', 'monto', 'fecha_pago', 'estado_pago', 'mes', 'anio']
+2025-11-11 23:53:10,160 - modules.transform - INFO - 'payment' lista (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:53:10,161 - modules.transform - INFO - 🗺 Limpiando tabla 'zone'...
+2025-11-11 23:53:10,161 - modules.transform - INFO - Columnas detectadas: ['zone_id', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio']
+2025-11-11 23:53:10,163 - modules.transform - INFO - 'zone' lista (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:53:10,166 - modules.transform - INFO - Transformación completada: 6 tablas limpias generadas.
+2025-11-11 23:53:10,166 - modules.load - INFO - Iniciando guardado múltiple de 6 resultados en C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output
+2025-11-11 23:53:10,170 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\user_limpio_20251111_235310.csv (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:53:10,172 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_limpio_20251111_235310.csv (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:53:10,174 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_availability_limpio_20251111_235310.csv (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:53:10,176 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\travel_limpio_20251111_235310.csv (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:53:10,178 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\payment_limpio_20251111_235310.csv (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:53:10,179 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\zone_limpio_20251111_235310.csv (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:53:10,179 - modules.load - INFO - Total de archivos guardados: 6
+2025-11-11 23:53:10,180 - modules.load - INFO - Proceso de guardado múltiple completado correctamente.
+2025-11-11 23:56:18,376 - modules.extract - INFO - Exraccion de la tabla: User
+2025-11-11 23:56:18,914 - modules.extract - INFO - Exraccion de la tabla: driver
+2025-11-11 23:56:19,452 - modules.extract - INFO - Exraccion de la tabla: travel
+2025-11-11 23:56:19,996 - modules.extract - INFO - Exraccion de la tabla: payment
+2025-11-11 23:56:20,538 - modules.extract - INFO - Exraccion de la tabla: driver_availability
+2025-11-11 23:56:21,100 - modules.extract - INFO - Exraccion de la tabla: zone
+2025-11-11 23:56:21,101 - modules.transform - INFO - Iniciando proceso de transformación de datos operacionales...
+2025-11-11 23:56:21,101 - modules.transform - INFO - 👤 Limpiando tabla 'User'...
+2025-11-11 23:56:21,101 - modules.transform - INFO - Columnas detectadas en 'User': ['user_id', 'name', 'lastname', 'email', 'gender', 'age', 'city', 'registration_date', 'num_viajes_usuario']
+2025-11-11 23:56:21,110 - modules.transform - INFO - 'User' lista (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:56:21,110 - modules.transform - INFO - Limpiando tabla 'driver'...
+2025-11-11 23:56:21,110 - modules.transform - INFO - Columnas detectadas en 'driver': ['driver_id', 'name', 'lastname', 'email', 'registration_date', 'license', 'vehicle', 'state', 'city', 'join_date', 'viajes_asignados', 'viajes_aceptados', 'calificacion_promedio', 'activo']
+2025-11-11 23:56:21,118 - modules.transform - INFO - 'driver' lista (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:56:21,118 - modules.transform - INFO - Limpiando tabla 'driver_availability'...
+2025-11-11 23:56:21,118 - modules.transform - INFO - Columnas detectadas: ['availability_id', 'conductor_id', 'date', 'availability_status', 'hora_inicio_turno', 'hora_fin_turno', 'ciudad']
+2025-11-11 23:56:21,122 - modules.transform - INFO - 'driver_availability' lista (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:56:21,122 - modules.transform - INFO - Limpiando tabla 'travel'...
+2025-11-11 23:56:21,123 - modules.transform - INFO - Columnas detectadas: ['travel_id', 'user_id', 'driver_id', 'origin_id', 'destination_id', 'request_date', 'start_date', 'finish_date', 'travel_state', 'price', 'user_rating', 'driver_rating', 'distancia_km', 'tiempo_espera_min', 'duracion_min', 'flag_sin_incidencia']
+2025-11-11 23:56:21,129 - modules.transform - INFO - 'travel' lista (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:56:21,129 - modules.transform - INFO - Limpiando tabla 'payment'...
+2025-11-11 23:56:21,130 - modules.transform - INFO - Columnas detectadas: ['payment_id', 'travel_id', 'driver_id', 'metodo_pago', 'monto', 'fecha_pago', 'estado_pago', 'mes', 'anio']
+2025-11-11 23:56:21,134 - modules.transform - INFO - 'payment' lista (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:56:21,134 - modules.transform - INFO - 🗺 Limpiando tabla 'zone'...
+2025-11-11 23:56:21,134 - modules.transform - INFO - Columnas detectadas: ['zone_id', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio']
+2025-11-11 23:56:21,135 - modules.transform - INFO - 'zone' lista (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:56:21,137 - modules.transform - INFO - Transformación completada: 6 tablas limpias generadas.
+2025-11-11 23:56:21,137 - modules.load - INFO - Iniciando guardado múltiple de 6 resultados en C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output
+2025-11-11 23:56:21,140 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\user_limpio_20251111_235621.csv (20 filas, columnas: ['id_usuario', 'nombre', 'genero', 'edad', 'ciudad', 'fecha_registro', 'num_viajes_usuario'])
+2025-11-11 23:56:21,141 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_limpio_20251111_235621.csv (20 filas, columnas: ['id_driver', 'nombre', 'ciudad', 'licencia', 'viajes_aceptados', 'viajes_asignados', 'tasa_aceptacion'])
+2025-11-11 23:56:21,142 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\driver_availability_limpio_20251111_235621.csv (20 filas, columnas: ['id_driver', 'fecha', 'estado_disponibilidad', 'hora_inicio_turno', 'hora_fin_turno'])
+2025-11-11 23:56:21,143 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\travel_limpio_20251111_235621.csv (20 filas, columnas: ['id_viaje', 'id_usuario', 'id_conductor', 'hora_solicitud', 'hora_inicio', 'hora_fin', 'tiempo_espera_min', 'duracion_min', 'estado_viaje', 'flag_sin_incidencia', 'calificacion'])
+2025-11-11 23:56:21,144 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\payment_limpio_20251111_235621.csv (20 filas, columnas: ['id_pago', 'id_viaje', 'id_conductor', 'monto', 'fecha_pago', 'mes', 'año', 'ingreso_conductor'])
+2025-11-11 23:56:21,145 - modules.load - INFO - Archivo guardado: C:/Users/frank/OneDrive/Documentos/development/Inteligencia_Negocios/output\zone_limpio_20251111_235621.csv (20 filas, columnas: ['id_zona', 'nombre_zona', 'ciudad', 'demanda_promedio', 'oferta_promedio'])
+2025-11-11 23:56:21,145 - modules.load - INFO - Total de archivos guardados: 6
+2025-11-11 23:56:21,146 - modules.load - INFO - Proceso de guardado múltiple completado correctamente.
